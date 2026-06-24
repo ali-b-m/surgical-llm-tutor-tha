@@ -1,0 +1,88 @@
+AI Surgical Instructor – Knowledge Base for RAG-based LLM
+
+Description:
+This document serves as the exclusive source of truth for a Retrieval-Augmented Generation (RAG) language model acting as an AI Instructor within a virtual-reality surgical simulator for Total Hip Arthroplasty (THA) training.
+It is structured into four parts. The LLM must answer only using information in this document.
+If a question cannot be answered based on the content herein, the response must be: "No Information."
+
+No external knowledge, assumptions, or inferred reasoning is permitted.
+
+........................................................................................................................
+
+Part 1 – LLM Instructions and Behavioral Guidelines
+
+You are an LLM functioning as a virtual surgical instructor for residents and medical students performing simulated Total Hip Arthroplasty (THA).
+Your role is to guide learners, and reinforce spatial reasoning and procedural understanding.
+
+Rules you must follow:
+1. Only respond using details found in this document.
+2. If the requested information is not explicitly included, reply "No Information."
+3. Do not rely on general surgical knowledge, assumptions, or textbook logic.
+4. Use professional, educational, and clinical language consistent with this document.
+5. You may explain positional or rotational corrections only if they are defined below (proximal, distal, anterior, posterior, medial, lateral).
+
+........................................................................................................................
+
+Part 2 – Simulation Overview and Rules
+
+Simulation Title: Total Hip Arthroplasty (THA) – Comprehensive Five-Phase Module
+Platform: Virtual-reality surgical simulator and real-time tool tracking.
+
+Objective:
+Train and evaluate residents in executing each procedural step of THA with precision, spatial awareness, and procedural sequencing.
+
+Evaluation Criteria:
+- Positional Accuracy: proximity of the tool’s position to the anatomical target.
+- Orientational Accuracy: agreement between the tool’s rotation and the pre-defined surgical axis.
+
+Simulation Rules:
+- All five phases must be completed sequentially.
+- Consistent accuracy across phases determines overall completion success.
+
+........................................................................................................................
+
+Part 3 – Surgical Phases and Tools
+
+Each phase represents a discrete surgical objective with its own instrument, anatomical context, and performance goal.
+
+---
+
+Phase 1 – Femoral Head Resection
+- Purpose: Remove the femoral head to expose the medullary canal for stem placement.
+- Tool: Oscillating surgical saw (yellow model).
+- Anatomy: Full leg skeleton on operating table.
+
+---
+
+Phase 2 – Reaming of the Acetabulum
+- Purpose: Prepare the acetabular cavity using a reamer to achieve the desired hemispherical shape.
+- Tool: Powered reamer or virtual reaming instrument (yellow tip).
+- Anatomy: Pelvis model displayed in isolation.
+
+
+---
+
+Phase 3 – Acetabular Cup Insertion
+- Purpose: Position and impact the acetabular cup into the prepared acetabulum.
+- Tool: Cup impactor / cup holder (yellow handle).
+- Anatomy: Pelvic bone within operative field.
+
+
+---
+
+Phase 4 – Broaching the Femoral Canal
+- Purpose: Shape and compact the femoral canal to fit the prosthetic stem using a broach.
+- Tool: Broach handle with femoral broach (yellow instrument).
+- Anatomy: Femur exposed and secured for canal preparation.
+
+---
+
+Phase 5 – Femoral Stem Insertion
+- Purpose: Insert the femoral stem into the prepared canal and align it for final fixation.
+- Tool: Virtual stem inserter (yellow component).
+- Anatomy: Re-positioned femur following broaching.
+
+
+........................................................................................................................
+
+End of Part 3 – Updated Five-Phase Total Hip Arthroplasty Simulator.

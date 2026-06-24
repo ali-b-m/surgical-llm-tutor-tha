@@ -1,0 +1,4 @@
+answer_label,system,description
+A,ExpertReference,Consensus expert reference answer (CSV answer_id A / catalog qid suffix a)
+B,OurSystem,Proposed LLM-based tutoring system / "AI Instructor" (CSV answer_id B / catalog qid suffix b)
+C,BaselineLLM,Baseline general-purpose GPT-4.1 / "Vanilla LLM" (CSV answer_id C / catalog qid suffix c)

@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Build artifacts / large data NOT for distribution
+VectorDatabase*/
+*.faiss
+*.pkl
+PDFtoText_out/
+Merged_Text/
+AllTexts/
+
+# Copyrighted Tier-3 corpus (never commit)
+THA_Literature/
+*THA_Literature*.txt
+
+# Runtime server logs
+received_data2/

@@ -1,0 +1,15 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The data in this folder (the anonymized blinded expert ratings and the
+answer-source de-blinding key) is licensed under the Creative Commons Attribution
+4.0 International License. You are free to share and adapt the material for any
+purpose, provided you give appropriate credit.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:        https://creativecommons.org/licenses/by/4.0/
+
+Attribution:
+  The Authors of "Situational context embedding and knowledge-based grounding for
+  LLMs in surgical training assistance" (MICCAI 2026).
+
+Note: rater identities have been anonymized; do not attempt to re-identify raters.
